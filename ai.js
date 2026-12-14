@@ -23,7 +23,7 @@ async function loadAI() {
 
   generator = await pipeline(
     "text-generation",
-    "onnx-community/Qwen2.5-0.5B-Instruct",
+    "onnx-community/SmolLM2-135M-Instruct-ONNX-MHA",
     {
       device: "webgpu",
       dtype: "q4",
@@ -83,7 +83,7 @@ window.send = async function () {
     ];
 
     const result = await generator(messages, {
-      max_new_tokens: 128,
+      max_new_tokens: 64,
       do_sample: true,
       temperature: 0.7,
       top_p: 0.9,
