@@ -25,7 +25,7 @@ async function loadAI() {
     "text-generation",
     "onnx-community/Qwen2.5-0.5B-Instruct",
     {
-      device: "wasm",
+      device: "webgpu",
       dtype: "q4",
       progress_callback: (p) => {
         if (p.status === "progress") {
